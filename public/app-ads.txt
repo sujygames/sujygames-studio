@@ -80,6 +80,8 @@ loopme.com,10999,RESELLER,6c8d5f95897a5a3b
 loopme.com,5679,RESELLER,6c8d5f95897a5a3b
 media.net,8CUN37DCC,RESELLER
 media.net,8CUP1N1F2,RESELLER
+media.net,8CU12AQ1Y,RESELLER
+media.net,8CU9B72O6,RESELLER
 meitu.com,755,RESELLER
 mindtos.com,maca7398339177c05,RESELLER
 mintegral.com,10030,RESELLER
@@ -137,6 +139,8 @@ sharethrough.com,4610,RESELLER,d53b998a7bd4ecd2
 sharethrough.com,4811,RESELLER,d53b998a7bd4ecd2
 sharethrough.com,NIRSC9f2,RESELLER,d53b998a7bd4ecd2
 sharethrough.com,ZqrIAHsE,RESELLER,d53b998a7bd4ecd2
+sharethrough.com,bXzzb1bR,RESELLER,d53b998a7bd4ecd2
+sharethrough.com,Bc6D1WHS,RESELLER,d53b998a7bd4ecd2
 showheroes.com,6037,RESELLER
 silvermob.com,576,RESELLER
 singularads.com,548745,RESELLER
@@ -160,6 +164,7 @@ taurusx.com,70090,RESELLER
 taurusx.com,80609,RESELLER
 thebrave.io,1234632,RESELLER,c25b2154543746ac
 themediagrid.com,1283WV,RESELLER,35d5010d7789b49d
+themediagrid.com,WS2D8N,RESELLER,9fac4a4a87c2a44f
 thunder-monetize.com,8888198173,RESELLER
 toponad.com,16513d1e193a2a,RESELLER,1d49fe424a1a456d
 tpmn.io,532,RESELLER
