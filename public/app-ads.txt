@@ -1,5 +1,4 @@
 bigo.sg,8zg258y5ix,DIRECT
-bigo.sg,8zg258y5ix,DIRECT
 adingenious.com, 70392, RESELLER
 start.io, 115550145, RESELLER
 rubiconproject.com, 27026, RESELLER, 0bfd66d529a55807
